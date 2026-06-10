@@ -36,6 +36,10 @@ Generasiya olunan URL-i brauzerə yapışdır və serverini seç.
 ```cmd
 set DISCORD_TOKEN=BURAYA_TOKENINI_YAZ
 python bot.py
+
+**PowerShell əmri
+$env:DISCORD_TOKEN="tokenini_bura_yaz"
+python bot.py
 ```
 
 **Linux / macOS:**
